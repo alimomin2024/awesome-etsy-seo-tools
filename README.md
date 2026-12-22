@@ -41,6 +41,7 @@ A curated collection of the best tools, generators, calculators, and guides for 
 ## 💰 Fee & Profit Calculators
 
 * **[SellerKite Etsy Fee Calculator](https://sellerkite.com/etsy-fee-calculator)** — Accurate, real-time fee breakdown (listing fees, transaction fees, payment processing, offsite ads, and shipping costs) to calculate exact profit margins before pricing products.
+* **[Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/)** — Free calculator that itemises Etsy listing, transaction, regulatory and payment processing fees so sellers know their real profit before pricing; no sign-up required.
 
 ---
 
